@@ -1,5 +1,7 @@
 <div align="center">
 
+![Vanta — Free gaming voice chat](docs/banner.png)
+
 # 🎙️ Vanta
 
 ### Free gaming voice chat. No signup. No install. Just talk.
